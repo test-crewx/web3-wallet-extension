@@ -1,0 +1,9 @@
+{
+  "name": "web3-wallet-extension",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test"
+  }
+}
