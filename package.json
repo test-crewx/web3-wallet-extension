@@ -1,0 +1,20 @@
+{
+  "name": "web3-wallet-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r --filter @web3-wallet/core build && pnpm -r --filter @web3-wallet/ui build && pnpm -r --filter @web3-wallet/extension build",
+    "build:extension": "pnpm --filter @web3-wallet/extension build",
+    "dev": "pnpm --filter @web3-wallet/extension dev",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r clean"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=8"
+  }
+}

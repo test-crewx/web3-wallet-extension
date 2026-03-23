@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --wallet-primary: #6366f1;
+  --wallet-primary-hover: #4f46e5;
+  --wallet-primary-active: #4338ca;
+  --wallet-secondary: #64748b;
+  --wallet-secondary-hover: #475569;
+  --wallet-danger: #ef4444;
+  --wallet-danger-hover: #dc2626;
+  --wallet-warning: #f59e0b;
+  --wallet-success: #22c55e;
+  --wallet-info: #3b82f6;
+
+  --wallet-bg: #0f172a;
+  --wallet-bg-secondary: #1e293b;
+  --wallet-bg-elevated: #1e293b;
+  --wallet-surface: #1e293b;
+  --wallet-surface-hover: #334155;
+  --wallet-border: #334155;
+  --wallet-border-focus: #818cf8;
+  --wallet-text: #f1f5f9;
+  --wallet-text-secondary: #94a3b8;
+  --wallet-text-tertiary: #64748b;
+  --wallet-text-inverse: #0f172a;
+  --wallet-overlay: rgba(0, 0, 0, 0.7);
+  --wallet-shadow-color: rgba(0, 0, 0, 0.3);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 360px;
+  height: 600px;
+  overflow: hidden;
+  background-color: var(--wallet-bg);
+  color: var(--wallet-text);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
