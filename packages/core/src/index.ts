@@ -7,3 +7,11 @@ export { getBuiltInTokens, findBuiltInToken, BUILT_IN_TOKENS } from './token-lis
 export type { TokenInfo } from './token-list.js';
 export { ERC20_ABI } from './erc20-abi.js';
 export { MemoryCache } from './cache.js';
+export {
+  KeyManager,
+  generateNewMnemonic,
+  validateMnemonic,
+  getDerivationPath,
+  setWebCrypto,
+} from './key-manager.js';
+export type { EncryptedKeystore, MnemonicStrength } from './key-manager.js';
