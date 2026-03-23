@@ -1,0 +1,20 @@
+{
+  "name": "web3-wallet-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web3 Wallet Chrome Extension",
+  "scripts": {
+    "dev:ui": "pnpm --filter @web3-wallet/ui dev",
+    "dev:extension": "pnpm --filter @web3-wallet/extension dev",
+    "build:ui": "pnpm --filter @web3-wallet/ui build",
+    "build:extension": "pnpm --filter @web3-wallet/extension build",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=9"
+  }
+}

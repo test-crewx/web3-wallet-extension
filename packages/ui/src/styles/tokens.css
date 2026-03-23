@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ─── Colors: Light Theme ─── */
+  --wallet-primary: #6366f1;
+  --wallet-primary-hover: #4f46e5;
+  --wallet-primary-active: #4338ca;
+  --wallet-secondary: #64748b;
+  --wallet-secondary-hover: #475569;
+  --wallet-danger: #ef4444;
+  --wallet-danger-hover: #dc2626;
+  --wallet-warning: #f59e0b;
+  --wallet-success: #22c55e;
+  --wallet-info: #3b82f6;
+
+  --wallet-bg: #ffffff;
+  --wallet-bg-secondary: #f8fafc;
+  --wallet-bg-elevated: #ffffff;
+  --wallet-surface: #f1f5f9;
+  --wallet-surface-hover: #e2e8f0;
+  --wallet-border: #e2e8f0;
+  --wallet-border-focus: #6366f1;
+  --wallet-text: #0f172a;
+  --wallet-text-secondary: #475569;
+  --wallet-text-tertiary: #94a3b8;
+  --wallet-text-inverse: #ffffff;
+  --wallet-overlay: rgba(15, 23, 42, 0.5);
+  --wallet-shadow-color: rgba(0, 0, 0, 0.08);
+
+  /* ─── Spacing Scale ─── */
+  --wallet-space-xs: 4px;
+  --wallet-space-sm: 8px;
+  --wallet-space-md: 16px;
+  --wallet-space-lg: 24px;
+  --wallet-space-xl: 32px;
+  --wallet-space-2xl: 48px;
+
+  /* ─── Typography Scale ─── */
+  --wallet-font-xs: 0.75rem;
+  --wallet-leading-xs: 1rem;
+  --wallet-font-sm: 0.875rem;
+  --wallet-leading-sm: 1.25rem;
+  --wallet-font-base: 1rem;
+  --wallet-leading-base: 1.5rem;
+  --wallet-font-lg: 1.125rem;
+  --wallet-leading-lg: 1.75rem;
+  --wallet-font-xl: 1.25rem;
+  --wallet-leading-xl: 1.75rem;
+  --wallet-font-2xl: 1.5rem;
+  --wallet-leading-2xl: 2rem;
+  --wallet-font-3xl: 1.875rem;
+  --wallet-leading-3xl: 2.25rem;
+
+  /* ─── Border Radii ─── */
+  --wallet-radius-sm: 4px;
+  --wallet-radius-md: 8px;
+  --wallet-radius-lg: 12px;
+  --wallet-radius-xl: 16px;
+  --wallet-radius-full: 9999px;
+}
+
+.dark {
+  /* ─── Colors: Dark Theme ─── */
+  --wallet-primary: #818cf8;
+  --wallet-primary-hover: #6366f1;
+  --wallet-primary-active: #4f46e5;
+  --wallet-secondary: #94a3b8;
+  --wallet-secondary-hover: #cbd5e1;
+  --wallet-danger: #f87171;
+  --wallet-danger-hover: #ef4444;
+  --wallet-warning: #fbbf24;
+  --wallet-success: #4ade80;
+  --wallet-info: #60a5fa;
+
+  --wallet-bg: #0f172a;
+  --wallet-bg-secondary: #1e293b;
+  --wallet-bg-elevated: #1e293b;
+  --wallet-surface: #1e293b;
+  --wallet-surface-hover: #334155;
+  --wallet-border: #334155;
+  --wallet-border-focus: #818cf8;
+  --wallet-text: #f1f5f9;
+  --wallet-text-secondary: #94a3b8;
+  --wallet-text-tertiary: #64748b;
+  --wallet-text-inverse: #0f172a;
+  --wallet-overlay: rgba(0, 0, 0, 0.7);
+  --wallet-shadow-color: rgba(0, 0, 0, 0.3);
+}
